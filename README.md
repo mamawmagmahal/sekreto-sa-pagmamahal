@@ -45,7 +45,7 @@ Become a skilled IT professional
 
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=mamawmagmahal&show_icons=true&theme=tokyonight&hide_border=true&title_color=00BFFF&icon_color=00BFFF" />
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mamawmagmahal&layout=compact&theme=tokyonight&hide_border=true&title_color=00BFFF" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHERWIN_PINAKABATANGSENIORCITIZEN&layout=compact&theme=tokyonight&hide_border=true&langs_count=1" />
 
 </div>
 
