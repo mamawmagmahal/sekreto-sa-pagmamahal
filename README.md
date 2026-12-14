@@ -43,9 +43,11 @@ Become a skilled IT professional
 
 <div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SHERWIN_PINAKABATANGSENIORCITIZEN&theme=tokyonight&hide_border=true" />
-</p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mamawmagmahal&show_icons=true&theme=tokyonight&hide_border=true&title_color=00BFFF&icon_color=00BFFF" />
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mamawmagmahal&layout=compact&theme=tokyonight&hide_border=true&title_color=00BFFF" />
+
+</div>
 
 🌌 MY DEVELOPER QUOTE
 
